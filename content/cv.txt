@@ -1,0 +1,51 @@
+# Tedi Mucaj
+Software Development Student | Biotechnology Graduate
+# Tedi Mucaj
+Software Development Student | Biotechnology Graduate
+
+## Profile
+Motivated biotechnology graduate currently studying software development at Holberton School. Passionate about technology, problem-solving and continuous learning. Experienced in customer service, client relationship management and laboratory research environments.
+
+## Skills
+- Linux and Bash
+- Git and GitHub
+- JavaScript fundamentals
+- Python fundamentals
+- Analytical thinking
+- Problem-solving
+- Communication and teamwork
+- Customer relationship management
+
+## Education
+Holberton School
+Software Development — Currently studying
+
+University of Tirana
+Bachelor's Degree in Biotechnology
+2021–2024
+
+## Professional Experience
+
+VIP Manager
+- Manage client relationships and provide personalized customer support.
+- Communicate with international clients.
+- Monitor customer activity and resolve inquiries.
+
+Call Center Agent — Teleperformance
+- Provided customer support.
+- Resolved customer inquiries and technical issues.
+- Developed communication and problem-solving skills.
+
+Laboratory Intern — Novida Laboratory
+- Completed a two-month laboratory internship.
+- Gained practical experience in serology, bacteriology and biochemistry.
+
+## Languages
+- Albanian — Native
+- English — B2
+- French — B2
+- Italian — B1
+
+## Contact
+Email: tedimucaj1@gmail.com
+GitHub: https://github.com/16034-pixel
