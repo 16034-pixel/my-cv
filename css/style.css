@@ -1,0 +1,264 @@
+/* Theme colours and shared layout values */
+:root {
+  color-scheme: light;
+  --color-navy: #0F172A;
+  --color-blue: #2563EB;
+  --color-background: #F1F5F9;
+  --color-text: #334155;
+  --color-white: #FFFFFF;
+  --content-width: 70rem;
+  --card-shadow: 0 4px 16px rgb(15 23 42 / 8%);
+}
+
+/* Base page styles */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+a {
+  color: var(--color-blue);
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--color-navy);
+}
+
+a:focus-visible {
+  border-radius: 0.2rem;
+  outline: 3px solid var(--color-navy);
+  outline-offset: 3px;
+}
+
+/* Dark introduction area and section navigation */
+header,
+footer {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+}
+
+header {
+  padding: 3.5rem 1.5rem 2rem;
+  text-align: center;
+}
+
+header h1,
+header > p,
+header nav {
+  max-width: var(--content-width);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+header h1 {
+  margin-top: 0;
+  margin-bottom: 0.25rem;
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  line-height: 1.15;
+}
+
+header > p {
+  margin-top: 0.75rem;
+  margin-bottom: 2rem;
+  color: #CBD5E1;
+  font-size: 1.15rem;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.5rem 0.85rem;
+  border-radius: 0.5rem;
+  color: var(--color-white);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+nav a:hover {
+  background-color: var(--color-white);
+  color: var(--color-navy);
+}
+
+nav a:focus-visible {
+  outline-color: var(--color-white);
+}
+
+/* CV cards in a centered, two-column layout */
+main {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  width: min(var(--content-width), calc(100% - 3rem));
+  margin: 2.5rem auto;
+}
+
+section {
+  min-width: 0;
+  padding: 1.75rem;
+  border-radius: 0.9rem;
+  background-color: var(--color-white);
+  box-shadow: var(--card-shadow);
+}
+
+#profile,
+#professional-experience {
+  grid-column: 1 / -1;
+}
+
+section h2 {
+  margin: 0 0 1rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 2px solid var(--color-background);
+  color: var(--color-navy);
+  font-size: 1.4rem;
+  line-height: 1.3;
+}
+
+section h2::after {
+  display: block;
+  width: 3rem;
+  height: 3px;
+  margin-top: 0.65rem;
+  background-color: var(--color-blue);
+  content: "";
+}
+
+section h3 {
+  margin: 1.25rem 0 0.35rem;
+  color: var(--color-navy);
+  font-size: 1.1rem;
+}
+
+section p {
+  margin: 0.5rem 0;
+}
+
+section ul {
+  margin: 0.5rem 0 0;
+  padding-left: 1.35rem;
+}
+
+section li {
+  padding-left: 0.15rem;
+}
+
+section li + li {
+  margin-top: 0.25rem;
+}
+
+section article + article {
+  margin-top: 1.25rem;
+  padding-top: 0.25rem;
+  border-top: 1px solid var(--color-background);
+}
+
+#skills ul,
+#languages ul {
+  padding-left: 1.2rem;
+}
+
+/* Footer and back-to-top link */
+footer {
+  padding: 1.25rem 1.5rem;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+footer a {
+  color: var(--color-white);
+  font-weight: 600;
+}
+
+footer a:hover {
+  color: #BFDBFE;
+}
+
+footer a:focus-visible {
+  outline-color: var(--color-white);
+}
+
+/* Stack cards and tighten spacing on smaller screens */
+@media (max-width: 700px) {
+  header {
+    padding: 2.75rem 1.25rem 1.5rem;
+  }
+
+  nav ul {
+    gap: 0.25rem;
+  }
+
+  nav a {
+    padding: 0.45rem 0.65rem;
+  }
+
+  main {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    width: min(100% - 2rem, var(--content-width));
+    margin: 1.5rem auto;
+  }
+
+  #profile,
+  #professional-experience {
+    grid-column: auto;
+  }
+
+  section {
+    padding: 1.35rem;
+  }
+}
+
+@media (max-width: 420px) {
+  header {
+    padding-right: 1rem;
+    padding-left: 1rem;
+  }
+
+  header > p {
+    font-size: 1rem;
+  }
+
+  main {
+    width: calc(100% - 1.5rem);
+  }
+
+  section {
+    padding: 1.15rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  nav a {
+    transition: none;
+  }
+}
