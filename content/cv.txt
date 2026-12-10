@@ -49,3 +49,18 @@ Laboratory Intern — Novida Laboratory
 ## Contact
 Email: tedimucaj1@gmail.com
 GitHub: https://github.com/16034-pixel
+
+## Projects
+
+Personal Online CV
+- Developed a responsive personal portfolio using HTML, CSS and JavaScript with AI assistance.
+- Implemented a light and dark mode switch.
+- Used Git and GitHub for version control.
+
+Linux Shell Fundamentals
+- Created Bash scripts for file management and Linux permissions.
+- Practiced command-line navigation and shell scripting.
+
+Git and GitHub Collaboration
+- Worked with branches, pull requests, forks and remotes.
+- Practiced merge conflict resolution and commit rollback.
